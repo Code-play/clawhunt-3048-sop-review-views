@@ -1,0 +1,20 @@
+# Byte code and test caches
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Local virtual environment (the suite is run through uv / an existing venv)
+.venv/
+venv/
+
+# Local database dumps and scratch work
+*.dump
+*.sql.gz
+var/
+_tmp/
+*.egg-info/
+build/
+dist/

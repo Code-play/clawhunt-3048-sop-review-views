@@ -1,0 +1,25 @@
+[project]
+name = "clawhunt-3048-sop-review-views"
+version = "0.1.0"
+description = "S6-SOPR-002: SOP instance completion rate and skip rate read-only statistics (Alembic + PostgreSQL 16)"
+requires-python = ">=3.11"
+dependencies = [
+  "alembic>=1.13",
+  "sqlalchemy>=2.0",
+  "psycopg[binary]>=3.1",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=8"]
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools]
+packages = ["app", "app.models"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"
+pythonpath = ["."]
